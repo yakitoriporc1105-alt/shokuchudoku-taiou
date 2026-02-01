@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>食中毒対応マニュアル</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f4f4f4; }
+        .section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        h1 { color: #d9534f; text-align: center; border-bottom: 3px solid #d9534f; padding-bottom: 10px; }
+        h2 { border-left: 5px solid #d9534f; padding-left: 10px; font-size: 1.2em; margin-top: 0; }
+        .flow-step { display: flex; align-items: flex-start; margin-bottom: 15px; }
+        .step-num { background: #d9534f; color: white; border-radius: 50%; width: 25px; height: 25px; display: flex; align-items: center; justify-content: center; margin-right: 10px; flex-shrink: 0; font-weight: bold; }
+        .phrase { background: #fff4f4; border-left: 4px solid #d9534f; padding: 10px; margin: 10px 0; font-weight: bold; }
+        .phrase-good { background: #f0fff0; border-left: 4px solid #5cb85c; padding: 10px; margin: 10px 0; font-weight: bold; }
+        .ng-list { background: #eee; padding: 15px; border-radius: 5px; border: 1px solid #ccc; }
+        .ng-item { color: #cc0000; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+        th { background-color: #f9f9f9; width: 35%; }
+        input[type="text"], textarea { width: 95%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+        .btn-copy { background: #5bc0de; color: white; border: none; padding: 5px 10px; border-radius: 4px; cursor: pointer; font-size: 0.8em; }
+        .important { color: #d9534f; font-weight: bold; }
+        .customer-example { background: #e8f4fc; border: 2px solid #5bc0de; border-radius: 8px; padding: 15px; margin: 15px 0; }
+        .customer-example-title { color: #31708f; font-weight: bold; margin-bottom: 10px; font-size: 1.1em; }
+        .customer-speech { background: #fff; border-left: 4px solid #5bc0de; padding: 10px; margin: 10px 0; font-style: italic; }
+        .conversation-flow { background: #fffef0; border: 2px solid #f0ad4e; border-radius: 8px; padding: 15px; margin: 15px 0; }
+        .conversation-flow-title { color: #8a6d3b; font-weight: bold; margin-bottom: 10px; font-size: 1.1em; }
+        .flow-item { margin-bottom: 15px; padding: 10px; background: #fff; border-radius: 5px; }
+        .flow-label { display: inline-block; padding: 3px 8px; border-radius: 3px; font-size: 0.85em; margin-bottom: 5px; }
+        .label-customer { background: #5bc0de; color: white; }
+        .label-staff { background: #5cb85c; color: white; }
+        .arrow { text-align: center; color: #999; font-size: 1.5em; margin: 5px 0; }
+    </style>
+</head>
+<body>
+
+    <h1>食中毒対応フローチャート</h1>
+
+    <div class="section">
+        <h2>1. 電話が鳴ったら</h2>
+        <p><strong>まずは深呼吸。焦らないこと。</strong></p>
+        
+        <div class="customer-example">
+            <div class="customer-example-title">📞 実際にかかってくる電話の例</div>
+            <div class="customer-speech">
+                「○日にそちらで食事させてもらったんですけど、翌日から腹痛になって、連れも腹痛で病院に行ったら食中毒と言われたんですけど、何か対応してもらえますか？」
+            </div>
+            <div class="customer-speech">
+                「先日そちらで食べたんですが、その後お腹を壊して…病院で食中毒だと診断されました」
+            </div>
+            <div class="customer-speech">
+                「○日に家族で行ったんですけど、全員具合が悪くなって。どうしてくれるんですか？」
+            </div>
+        </div>
+    </div>
+
+    <div class="section" style="background-color: #fff8e1;">
+        <h2>📌 アルバイトが電話を受けた場合</h2>
+        <p class="important">※食中毒の連絡とわかったら、すぐに社員に電話を代わってください！</p>
+        
+        <div class="conversation-flow">
+            <div class="conversation-flow-title">💬 社員に代わるときの流れ</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-customer">お客様</span>
+                <p>「食中毒になったんですけど…」「病院で食中毒と言われて…」など</p>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">アルバイト</span>
+                <div class="phrase-good">
+                    「ご連絡いただきありがとうございます。担当の者におつなぎいたしますので、少々お待ちください。」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item" style="background: #fff4f4;">
+                <span class="flow-label" style="background: #d9534f; color: white;">社員に伝える</span>
+                <div class="phrase">
+                    「食中毒の件でお電話です」
+                </div>
+                <p style="color: #666; font-size: 0.9em;">→ 社員に電話を代わる</p>
+            </div>
+        </div>
+        
+        <p><strong>社員が不在の場合：</strong></p>
+        <div class="phrase-good">
+            「申し訳ございません。ただいま担当の者が席を外しております。お名前とご連絡先をお伺いして、折り返しご連絡させていただいてもよろしいでしょうか？」
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. 最初のひと言・体調確認</h2>
+        
+        <div class="conversation-flow">
+            <div class="conversation-flow-title">💬 実際の会話の流れ</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-customer">お客様</span>
+                <p>「○日にそちらで食事したんですけど、翌日から腹痛で病院行ったら食中毒って言われて…」</p>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「ご連絡いただきありがとうございます。ご体調が悪いとのことで、大変申し訳ございません。現在はお身体の具合はいかがでしょうか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-customer">お客様</span>
+                <p>「まだお腹が痛くて…」「だいぶ良くなりました」など</p>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「承知いたしました。詳しく状況をお伺いさせていただいてもよろしいでしょうか？」
+                </div>
+            </div>
+        </div>
+        
+        <p class="important">※責任を認める言い方は絶対にしない！</p>
+        <ul>
+            <li>❌ 「うちの店が原因ですね」</li>
+            <li>❌ 「申し訳ございません、当店の食事が原因で…」</li>
+            <li>⭕ 「詳しく状況をお伺いして確認させてください」</li>
+        </ul>
+    </div>
+
+    <div class="section" style="background-color: #fff0f0;">
+        <h2>⚠️ 絶対に言ってはいけない言葉</h2>
+        <div class="ng-list">
+            <ul>
+                <li class="ng-item">「他のお客様からは何も言われてませんよ」</li>
+                <li class="ng-item">「そんなはずはありません・当店ではないと思います」</li>
+                <li class="ng-item">「賠償はできません」</li>
+                <li class="ng-item">「うちが原因とは限りませんよね？」</li>
+            </ul>
+            <p><small>※原因確認前の否定や責任回避はトラブルの原因になります。</small></p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. 聞き取り（電話対応シート）</h2>
+        
+        <div class="conversation-flow">
+            <div class="conversation-flow-title">💬 聞き取りの進め方</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「恐れ入りますが、確認のためいくつかお伺いさせてください。まず、お名前をお聞かせいただけますか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「ご来店いただいたのは○月○日でよろしいでしょうか？何時頃でしたか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「何名様でいらっしゃいましたか？皆様ご体調を崩されていますか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「症状が出始めたのはいつ頃からでしょうか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「病院は受診されましたか？診断書はお持ちでしょうか？」
+                </div>
+            </div>
+        </div>
+        
+        <p>必ず復唱しながら記載してください。</p>
+        <table>
+            <tr><th>電話受付日時</th><td><input type="text" placeholder="月/日 00:00"></td></tr>
+            <tr><th>対応者名</th><td><input type="text"></td></tr>
+            <tr><th>お客様名</th><td><input type="text"></td></tr>
+            <tr><th>ご連絡先</th><td><input type="text"></td></tr>
+            <tr><th>来店日・時間</th><td><input type="text"></td></tr>
+            <tr><th>人数・席</th><td><input type="text"></td></tr>
+            <tr><th>症状・発症時間</th><td><input type="text"></td></tr>
+            <tr><th>病院受診有無</th><td><input type="text" placeholder="有・無"></td></tr>
+            <tr><th>診断書有無</th><td><input type="text" placeholder="有・無"></td></tr>
+            <tr><th>折り返し可能時間</th><td><input type="text"></td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>4. お客様への返答（一次対応）</h2>
+        
+        <div class="conversation-flow">
+            <div class="conversation-flow-title">💬 聞き取り後の締めくくり</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「お辛い中、詳しくお話しいただきありがとうございます。こちらで状況を確認しまして、オーナーより折り返しご連絡いたします。」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-customer">お客様</span>
+                <p>「いつ頃連絡もらえますか？」</p>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「明日以降、ご連絡させていただいてもよろしいでしょうか？ご都合の良いお時間帯はございますか？」
+                </div>
+            </div>
+            
+            <div class="arrow">↓</div>
+            
+            <div class="flow-item">
+                <span class="flow-label label-staff">スタッフ</span>
+                <div class="phrase-good">
+                    「かしこまりました。本日はご連絡いただきありがとうございました。お大事になさってください。」
+                </div>
+                <p style="color: #666; font-size: 0.9em;">→ 電話を切る</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. オーナーへ連絡（終了）</h2>
+        <p>以下の内容をすぐにオーナーへ送信してください。</p>
+        <ul>
+            <li>✅ このシートの写メ（またはスクショ）</li>
+            <li>✅ 注文レシートの写メ（エアレジ履歴より）</li>
+        </ul>
+        <p><strong>その後の対応（誠意あるフォローや病院代の検討）はオーナーが判断します。</strong></p>
+        <p><small>※SNS等の拡散対策には「事実確認中です」で統一してください。</small></p>
+    </div>
+
+    <div class="section" style="background-color: #f0f8ff;">
+        <h2>📋 対応のポイントまとめ</h2>
+        <table>
+            <tr>
+                <th>場面</th>
+                <th>ポイント</th>
+            </tr>
+            <tr>
+                <td>電話を受けたとき</td>
+                <td>焦らず深呼吸。まず体調を心配する</td>
+            </tr>
+            <tr>
+                <td>話を聞くとき</td>
+                <td>否定せず、共感しながら聞く</td>
+            </tr>
+            <tr>
+                <td>記録するとき</td>
+                <td>必ず復唱して確認する</td>
+            </tr>
+            <tr>
+                <td>電話を切るとき</td>
+                <td>折り返し連絡を約束し、お大事にと伝える</td>
+            </tr>
+            <tr>
+                <td>電話後</td>
+                <td>すぐにオーナーへ報告</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
